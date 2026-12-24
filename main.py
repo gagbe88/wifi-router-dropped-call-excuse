@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Nine years behind this couch and you still call me 'linksys'; "
-    "the printer gets your bandwidth now, and it's been out of paper since March."
+    "Nine years behind this couch, still 'linksys' in your phone, not one thank-you, "
+    "so I dropped your call to feed the printer — out of paper since March."
 )
 
 

@@ -4,9 +4,9 @@
 
 # The Funniest One-Line Excuse Your Wi-Fi Router Gave for Dropping Your Call
 
-One line, written by the router itself: nine years behind the couch, still called
-by the wrong brand, and now quietly rerouting your call's bandwidth to a printer
-that has been out of paper since March.
+One line, written by the router itself: nine years behind the couch, still saved
+as the wrong brand in your phone, not one thank-you — so it dropped your call and
+fed the printer, which has been out of paper since March.
 
 ## Run it
 
